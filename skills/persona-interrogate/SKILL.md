@@ -1,6 +1,6 @@
 ---
 name: persona-interrogate
-description: Interrogate saved personas about a subject - cast each as an isolated agent with its own packet, collect findings and verdicts in a fixed vocabulary, confront disagreements, and synthesise the result. Use to judge whether a plan, document, diff, or decision holds up for the people it affects, or to ask those people questions in character; not for creating personas.
+description: Interrogate saved personas about a subject - cast each as an isolated agent with its own packet, collect findings and verdicts in a fixed vocabulary, confront disagreements, and synthesise the result. Use to judge whether a plan, document, diff, or decision holds up for the people it affects, or to ask those people questions in character. Use only when the user explicitly asks for it, or when another skill calls for it; not for creating personas.
 license: MIT
 ---
 
