@@ -11,6 +11,34 @@ A call that was hard to reverse, would surprise a future reader, and came out of
 written down as one numbered file under `docs/wizspec/decisions/` the moment it settles.
 _Avoid_: ADR, architecture decision record, decision record
 
+## Brainstorm
+
+**Brainstorm**:
+The file a brainstorm saves every session, under `docs/wizspec/brainstorms/`, named
+`YYYY-MM-DD-<slug>.md`, with a status (`exploring`, `narrowing`, `chosen`, `parked`, `dropped`)
+that is kept current.
+_Avoid_: ideation notes, exploration log
+
+**Sketch**:
+A rough, concrete version of the idea that the agent offers for the user to react to, because
+people recognise their idea faster than they can describe it.
+_Avoid_: option, proposal
+
+**Open gear**:
+The part of a brainstorm with no judging, no cost and no past decisions. It ends only when the user
+says to narrow.
+_Avoid_: divergent phase, ideation mode
+
+**Narrowing gear**:
+The part of a brainstorm where cost comes in and past decisions return as reminders. The user can
+go back to the open gear at any time.
+_Avoid_: convergent phase, evaluation
+
+**Reminder**:
+A past decision or blocker brought up in the narrowing gear, with its reason and whether that reason
+still seems to hold. The user weighs it; it never removes or bends an idea on its own.
+_Avoid_: constraint, rule
+
 ## Fresh eyes
 
 **Parent**:

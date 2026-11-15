@@ -1,6 +1,6 @@
 ---
 name: personas
-description: Route persona work to the right skill - persona-interview to create or revise a persona, persona-interrogate to have saved personas judge a subject or answer questions in character. Use as the entry point for anything involving personas, or when another workflow needs to cast one.
+description: Route persona work to the right skill - persona-interview to create or revise a persona, persona-interrogate to have saved personas judge a subject or answer questions in character. Use only when the user explicitly asks for persona work, or when another skill calls for it as one of its steps; never pick it on your own from a request that merely sounds persona-shaped.
 license: MIT
 ---
 

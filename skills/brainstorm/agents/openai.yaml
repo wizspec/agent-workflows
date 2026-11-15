@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brainstorm"
+  short_description: "Think an idea through with a creative partner"
+  default_prompt: "Use $brainstorm to help me think through this idea: offer rough versions I can react to, and narrow only when I say so."
