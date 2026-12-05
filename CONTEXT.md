@@ -82,6 +82,31 @@ The part of the child's idea that, if lost, would make it a different idea. Name
 the check that later development is measured against.
 _Avoid_: core, essence, hook
 
+## Evolve design
+
+**Variant**:
+One made design, shown so the user can look at it, under a label that is never reused.
+_Avoid_: option, candidate, mockup, sketch
+
+**Round**:
+One showing of variants together, and the user's picks from it. Every round is kept.
+_Avoid_: generation, iteration, batch
+
+**Pick**:
+A variant the user said they like. Carried into the next round unchanged, under the same label, and
+left out of the round after that when the user does not choose it again.
+_Avoid_: parent, winner, favourite, survivor
+
+**Mix**:
+A new variant that combines picks, taking something definite from each. Also how the agent finds out
+what the user liked about a pick.
+_Avoid_: child, offspring, cross, hybrid, blend
+
+**Jump**:
+A new variant made away from the picks, so the user keeps seeing designs the picks would never lead
+to. It answers the same want and fits the same hard limits.
+_Avoid_: mutation, wildcard, random variant
+
 ## Personas
 
 **Persona**:

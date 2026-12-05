@@ -56,6 +56,18 @@ Skipping the first step produces a fluent document that argues for nothing in pa
 narrow copyedit, or a format conversion is ordinary work. Do it directly and say that no skill
 applied, rather than dressing a small task in a workflow.
 
+## Evolve design is offered, not started
+
+Do not start `evolve-design` from here on your own pick. When the request is design work, meaning
+something the user will judge by looking at it whose look is not settled yet, say in a line that
+the skill exists and what it would do: rounds of variants to pick from, each built from the picks,
+mixes of them, and jumps further away. Run it when the user says yes, or asks for it by name, and
+otherwise do the work directly. It takes several rounds of the user's attention, and a user who
+wanted one version made should get one.
+
+When what is unsettled is the idea and not its look, that is `brainstorm`, and a design in the sense
+of a plan or a structure goes to `grill`.
+
 ## Personas are not routed to
 
 Do not pick or suggest `personas` from here, even when a request looks persona-shaped. Persona work

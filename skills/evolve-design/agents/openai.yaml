@@ -1,0 +1,6 @@
+interface:
+  display_name: "Evolve Design"
+  short_description: "Find a design by picking from rounds of variants"
+  default_prompt: "Use $evolve-design to design what I describe: show me variants to pick from, and build each next round from the ones I pick."
+policy:
+  allow_implicit_invocation: false

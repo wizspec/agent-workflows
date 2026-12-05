@@ -15,6 +15,7 @@ agents that read the format.
 | --- | --- |
 | [`brainstorm`](skills/brainstorm/) | Thinks an idea through with you as a creative partner, offering rough versions to react to, then narrows it with cost and past decisions as reminders. Saves a Brainstorm with a status every session. |
 | [`document-writing-orchestrator`](skills/document-writing-orchestrator/) | Plans, drafts, revises, and validates substantial documents through controlled source use and a reviewer derived from the document's real-world job. |
+| [`evolve-design`](skills/evolve-design/) | Finds a design by showing you variants to pick from. Each round keeps your picks, mixes them into new variants, and adds a few from further away, until one is right. Runs only when you ask for it; an agent may offer it when you have design work. |
 | [`fresh-eyes`](skills/fresh-eyes/) | Gets an idea for something new from an agent that knows nothing about the project, then grounds it by answering that agent's questions with facts. |
 | [`grill`](skills/grill/) | Interrogates a plan or design one question at a time, capturing the agreed vocabulary in a glossary and each hard call as a written decision as they settle. |
 | [`persona-interrogate`](skills/persona-interrogate/) | Casts saved personas as isolated agents to judge a subject or answer questions in character, and synthesises their findings and verdicts. |
