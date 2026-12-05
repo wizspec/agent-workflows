@@ -81,9 +81,9 @@ including anything you suspect is out of reach. You may also ask how things like
 before or what has worked; that answer will be marked as precedent, and it is yours to use or
 ignore. Someone who knows the circumstances will answer with facts, not opinions about your idea.
 
-Your reply should contain: what you understood they want, your thinking including the paths you
-dropped, the idea, its heart, and your numbered questions, or that you have none and whether you
-believe the idea can be made as it stands.
+Your reply should contain: what you understood they want, the idea, its heart, the other ideas you
+considered and dropped (one line each), and your numbered questions, or that you have none and
+whether you believe the idea can be made as it stands.
 ```
 
 ## Grounding reply

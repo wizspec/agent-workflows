@@ -47,7 +47,9 @@ should be. Write your precedent down, including your own guess at the idea, befo
 returns. You will report the idea beside it, and a child's idea that matches your guess is a sign
 that something leaked into the brief.
 
-Ask the user only when the want itself is unclear. The rest you can usually sort yourself.
+Ask the user only when the want itself is unclear. The rest you can usually sort yourself. When you
+do ask, here or later, ask in plain text rather than through a tool with preset choices, so the user
+can explain instead of picking from options you imagined.
 
 ## Write the brief
 
@@ -93,8 +95,8 @@ the child through them by relaying its questions and your answers.
 
 ## Ground the idea
 
-The child returns the want in its own words, its thinking, one idea, the idea's heart, and its
-questions. Read the restatement first, and tell a misreading from a reframe. A child that says it
+The child returns the want in its own words, one idea, the idea's heart, the ideas it dropped, and
+its questions. Read the restatement first, and tell a misreading from a reframe. A child that says it
 followed a different want on purpose has had an idea about the want itself, which is often the most
 original move available; carry it through and put it in front of the user. A child that misread the
 want without noticing shows that the brief failed, and an idea built on a misunderstanding can look

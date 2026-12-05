@@ -37,8 +37,9 @@ produces sharper answers than a blank page. Say in one line what the draft is ba
 ## Run the interview
 
 Use the `grill` skill's discipline. Load it when the runtime can; when it cannot, apply its rules
-directly: one question at a time, wait for the answer, give a recommended answer with reasoning
-every time, look up facts instead of asking, and put only decisions to the user.
+directly: one question at a time, asked in plain text rather than through a tool with preset
+choices, wait for the answer, give a recommended answer with reasoning every time, look up facts
+instead of asking, and put only decisions to the user.
 
 Spend the questions where the persona fails. In order:
 
