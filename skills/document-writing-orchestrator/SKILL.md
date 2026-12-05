@@ -48,7 +48,8 @@ Before drafting, recover or state the smallest useful brief:
 - format, rendering, citation, or publication constraints.
 
 Infer missing details from the request and repository when the choice is low risk. Ask the user only
-when a missing choice would materially change the result. Do not invent approval, evidence, policy,
+when a missing choice would materially change the result, and ask in plain text rather than through
+a tool with preset choices, so they can explain rather than pick. Do not invent approval, evidence, policy,
 or house style.
 
 Create an in-session source register when more than a few inputs are involved. Record each source's

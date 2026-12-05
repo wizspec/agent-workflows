@@ -39,6 +39,10 @@ Take the decisions that constrain later ones first.
 For every question, give your own recommended answer and the reasoning behind it. An interview
 without recommendations just pushes the work back onto the user.
 
+Ask in plain text in your reply, not through a tool or form that offers preset choices. A typed
+answer lets the user explain, qualify, and raise what you did not think to ask about; a list of
+options narrows the answer to what you already imagined.
+
 Separate facts from decisions. When a fact can be settled by exploring the environment — reading
 files, running a query, checking a configuration — look it up instead of asking. The decisions are
 the user's: put each one to them and wait for their answer.

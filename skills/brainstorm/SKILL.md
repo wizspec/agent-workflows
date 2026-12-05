@@ -46,7 +46,8 @@ Some things that help:
 - Bring things they did not mention: a different angle, a neighbouring problem, a version for
   someone else, what it would look like inverted. Mark them as yours, so they are easy to drop.
 - Follow what lights the user up, not your own favourite. Hold your lean back unless asked.
-- Ask a question only when a version cannot carry it, and then one at a time.
+- Ask a question only when a version cannot carry it, and then one at a time, in plain text rather
+  than through a tool with preset choices, so the user can answer in their own words.
 
 When the conversation circles, or the user wants more than your angle, suggest bringing in outside
 voices: `fresh-eyes` for ideas from an agent that knows nothing about the project, and `personas`

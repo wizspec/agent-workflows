@@ -27,7 +27,8 @@ Pin down three inputs before choosing anyone:
   question. When they only want answers, leave the verdict out; and
 - **the cast**: which personas take part.
 
-Ask the user only when a missing input would change the run materially.
+Ask the user only when a missing input would change the run materially, and ask in plain text
+rather than through a tool with preset choices, so they can explain rather than pick.
 
 ## Choose the cast
 
