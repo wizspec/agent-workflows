@@ -108,9 +108,6 @@ posts and release notes.
    details they need.
 4. Read the draft against the questions above, then once more as the reader would.
 
-For a substantial document whose sources, structure and review matter, run
-`document-writing-orchestrator` for the process and use this guidance for the prose it produces.
-
 ## Reviewing
 
 1. Read the whole text before judging any line. Some problems only show at the paragraph level, such

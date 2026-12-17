@@ -14,7 +14,6 @@ agents that read the format.
 | Skill | What it does |
 | --- | --- |
 | [`brainstorm`](skills/brainstorm/) | Thinks an idea through with you as a creative partner, offering rough versions to react to, then narrows it with cost and past decisions as reminders. Saves a Brainstorm with a status every session. |
-| [`document-writing-orchestrator`](skills/document-writing-orchestrator/) | Plans, drafts, revises, and validates substantial documents through controlled source use and a reviewer derived from the document's real-world job. |
 | [`evolve-design`](skills/evolve-design/) | Finds a design by showing you variants to pick from. Each round keeps your picks, mixes them into new variants, and adds a few from further away, until one is right. Runs only when you ask for it; an agent may offer it when you have design work. |
 | [`fresh-eyes`](skills/fresh-eyes/) | Gets an idea for something new from an agent that knows nothing about the project, then grounds it by answering that agent's questions with facts. |
 | [`grill`](skills/grill/) | Interrogates a plan or design one question at a time, capturing the agreed vocabulary in a glossary and each hard call as a written decision as they settle. |
@@ -45,7 +44,7 @@ npx skills add wizspec/agent-workflows --list
 repository contains before trusting it.
 
 ```bash
-npx skills add wizspec/agent-workflows --skill document-writing-orchestrator --agent claude-code --agent codex
+npx skills add wizspec/agent-workflows --skill grill --agent claude-code --agent codex
 ```
 
 Repeat `--skill` and `--agent` to select several, or pass `--all` to install every skill for every
@@ -65,7 +64,7 @@ reaches every agent. Pass `--copy` when symlinks are unavailable.
 ### Run a skill without installing it
 
 ```bash
-npx skills use wizspec/agent-workflows@document-writing-orchestrator | claude
+npx skills use wizspec/agent-workflows@grill | claude
 ```
 
 This prints the skill as a ready-to-pipe prompt. Pass `--agent claude-code` instead of piping to
@@ -75,8 +74,8 @@ start that agent interactively with the skill already loaded.
 
 ```bash
 npx skills list
-npx skills update document-writing-orchestrator
-npx skills remove document-writing-orchestrator
+npx skills update grill
+npx skills remove grill
 ```
 
 ### Install by hand
@@ -86,7 +85,7 @@ directory works without any tooling:
 
 ```bash
 git clone https://github.com/wizspec/agent-workflows.git
-cp -r agent-workflows/skills/document-writing-orchestrator ~/.claude/skills/
+cp -r agent-workflows/skills/grill ~/.claude/skills/
 ```
 
 The `skills` CLI documents the
@@ -130,7 +129,7 @@ skill in this repository.
 To additionally check a skill against the specification's reference implementation:
 
 ```bash
-npx skills-ref validate skills/document-writing-orchestrator
+npx skills-ref validate skills/grill
 ```
 
 ## Contributing
